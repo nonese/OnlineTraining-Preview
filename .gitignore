@@ -1,0 +1,22 @@
+# Only the reviewed front-end preview belongs in this repository.
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/index.html
+!/package.json
+!/package-lock.json
+!/tsconfig.json
+!/vite.config.js
+!/src/
+!/src/main.ts
+!/src/App.vue
+!/src/assets/
+!/src/assets/main.css
+!/src/components/
+!/src/components/PixelPanel.vue
+!/src/pages/
+!/src/pages/index.vue
+!/src/pages/student.vue
+!/src/pages/algorithms/
+!/src/pages/algorithms/index.vue
