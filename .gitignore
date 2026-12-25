@@ -20,3 +20,17 @@
 !/src/pages/student.vue
 !/src/pages/algorithms/
 !/src/pages/algorithms/index.vue
+
+# Only the illustrations linked from the public README.
+!/docs/
+!/docs/images/
+!/docs/images/cover.png
+!/docs/images/venues.jpg
+!/docs/images/recommendation.jpg
+!/docs/images/classroom.jpg
+!/docs/images/kite.jpg
+!/docs/images/sort.jpg
+!/docs/images/speech.jpg
+!/docs/images/platform.png
+!/docs/images/platform.svg
+!/docs/images/poster.png
